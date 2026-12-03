@@ -1,129 +1,131 @@
-# Danh sach tieu de ung dung can quan ly - Level 1
-# Mac dinh CHUA CAM; sap xep theo nhom chuc nang. Chu quan can kiem tra truoc khi bat.
+# Danh sách tiêu đề ứng dụng cần quản lý - Level 1
+# Mặc định CHƯA CẤM; chủ quán kiểm tra trước khi bật.
+# Dòng tiêu đề nhóm dạng # 01. Mô tả; thứ tự nhóm theo vị trí trong file.
+# Mỗi dòng bên dưới là một từ khóa; không đổi nội dung từ khóa khi phân nhóm.
 
-# 01. CHONG KILL / TAT AGENT / DONG PHAN MEM TINH TIEN
+# 01. Phần mềm điều khiển từ xa
+AeroAdmin
+Ammyy Admin
+AnyDesk
+LiteManager
+LogMeIn
+Remote
+RustDesk
+TeamViewer
+TightVNC
+UltraViewer
+UltraVNC
+Weezo first launch
+
+# 02. Phần mềm can thiệp, Kill ứng dụng
+1PowerTool
+Disable Billing Client
+Kill Billing Client
+Kill CMS Agent
 Kill CSM Client
 Kill GCafe Client
-Kill Billing Client
-Disable Billing Client
-Stop Billing Client
-Terminate Billing Client
-Kill CMS Agent
-ProcessKO
 KillProcess
-Process Killer
 PCHunter
+Process Explorer
+Process Hacker
+Process Killer
+ProcessKO
+Stop Billing Client
+System Informer
+Terminate Billing Client
 
-# 02. HACK GIO CHOI / TIEN GIO / BYPASS TINH TIEN
-Hack csm
-csm hack
-time csm
-Hack time
-Hack giờ chơi
-Hack gio choi
-Hack giờ net
-Hack gio net
-Hack giờ phòng net
-Hack gio phong net
-Hack tiền giờ
-Hack tien gio
-Hack tiền net
-Hack tien net
-Hack tiền phòng net
-Hack tien phong net
-Đóng băng giờ chơi
-Dong bang gio choi
-Tăng giờ chơi
-Tang gio choi
-CSM Hack Time
-CSM Time Hack
-CSM Time Freeze
-CSM Bypass
-GCafe Hack Time
-GCafe Time Hack
-GCafe Time Freeze
-GCafe Bypass
-CMS NetCafe Hack Time
-CMS NetCafe Bypass
-CMS NetCafe Time Freeze
-NetCafe Time Hack
-NetCafe Time Freeze
-NetCafe Billing Bypass
-Billing Time Hack
+# 03. Can thiệp phần mềm tính tiền
 Billing Bypass
-CyberCafe Time Hack
+Billing Time Hack
+CMS NetCafe Bypass
+CMS NetCafe Hack Time
+CMS NetCafe Time Freeze
+CSM Bypass
+csm hack
+CSM Hack Time
+CSM Time Freeze
+CSM Time Hack
 CyberCafe Billing Hack
+CyberCafe Time Hack
+Dong bang gio choi
+GCafe Bypass
+GCafe Hack Time
+GCafe Time Freeze
+GCafe Time Hack
+Hack csm
+Hack gio choi
+Hack gio net
+Hack gio phong net
+Hack giờ chơi
+Hack giờ net
+Hack giờ phòng net
+Hack tien gio
+Hack tien net
+Hack tien phong net
+Hack time
+Hack tiền giờ
+Hack tiền net
+Hack tiền phòng net
+NetCafe Billing Bypass
+NetCafe Time Freeze
+NetCafe Time Hack
+Tang gio choi
+time csm
+Tăng giờ chơi
+Đóng băng giờ chơi
 
-# 03. HACK GAME / CHEAT / CAN THIEP BO NHO
-Cheat Engine
-Memory Hack
-Hack Memory
-Game Injector
-DLL Injector
+# 04. Phần mềm Hack / Cheat game
 Aimbot
-Wallhack
+battleground hack
+Cheat Engine
+CS2 Cheat
+DLL Injector
 ESP Hack
+Game Injector
+GTA Cheat
+hack battleground
+Hack CS2
+Hack GTA
+Hack Memory
 Hack PUBG
+Hack Valorant
+Memory Hack
 PUBG Cheat
 pubg hack
 pubg steam hack
-hack battleground
-battleground hack
-Hack Valorant
 Valorant Cheat
-Hack CS2
-CS2 Cheat
-Hack GTA
-GTA Cheat
+Wallhack
 
-# 04. CO BAC / CA CUOC
-188BET
+# 05. Website cờ bạc, cá cược
 12bet.com
-M88.com
 166bet
+188BET
 bet365
 Bodog
-V9BET -
 Fun88 -
+M88.com
+V9BET -
 
-# 05. DIEU KHIEN MAY TU XA
-AnyDesk
-UltraViewer
-TeamViewer
-RustDesk
-UltraVNC
-LiteManager
-AeroAdmin
-Remote
-LogMeIn
-TightVNC
-Weezo first launch
-Ammyy Admin
-
-# 06. CONG CU MANG / TAT KET NOI / DOS
-NetCut
-IGMP Nuke
-IP Attacher
+# 06. Công cụ can thiệp kết nối mạng
 B2 DoS
 DDoS
-WinPcap
 ettercap
+IGMP Nuke
+IP Attacher
+NetCut
+WinPcap
 
-# 07. QUAN LY TIEN TRINH / HE THONG
-Process
-Task Manager
-Trình quản lý tác vụ
-Resource Monitor
-Process Explorer
-Process Hacker
-System Informer
-Task Manager DeLuxe
-DTaskManager
+# 07. Công cụ quản lý tiến trình, hệ thống
 AnVir Task Manager
-TaskExplorer
-System Explorer
 Daphne
+DTaskManager
+Process
+Resource Monitor
+System Explorer
+Task Manager
+Task Manager DeLuxe
+TaskExplorer
+Trình quản lý tác vụ
 
-# 08. CONG CU KHAC - KIEM TRA TRUOC KHI BAT
-1PowerTool
+# 08. Công cụ khác - kiểm tra trước khi bật
 EagleGet
