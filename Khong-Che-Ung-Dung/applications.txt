@@ -29,44 +29,44 @@ hi88
 mu88
 tf88
 
-# 02. Website nội dung người lớn (tên riêng - Level 1)
-pornhub
-xvideos
-xnxx
-xhamster
-redtube
-youporn
-tube8
-spankbang
-eporner
-tnaflix
-hqporner
-beeg
-youjizz
-drtuber
-sxyprn
-brazzers
-bangbros
-realitykings
-naughtyamerica
-mofos
-teamskeet
-digitalplayground
-chaturbate
-stripchat
-livejasmin
-bongacams
-camsoda
-myfreecams
-flirt4free
-nhentai
-hanime
-hentaihaven
-missav
-javhd
-javmost
-javbus
-vlxx
+# 02. Website nội dung người lớn (tên riêng - Level 2)
+# Level2: pornhub
+# Level2: xvideos
+# Level2: xnxx
+# Level2: xhamster
+# Level2: redtube
+# Level2: youporn
+# Level2: tube8
+# Level2: spankbang
+# Level2: eporner
+# Level2: tnaflix
+# Level2: hqporner
+# Level2: beeg
+# Level2: youjizz
+# Level2: drtuber
+# Level2: sxyprn
+# Level2: brazzers
+# Level2: bangbros
+# Level2: realitykings
+# Level2: naughtyamerica
+# Level2: mofos
+# Level2: teamskeet
+# Level2: digitalplayground
+# Level2: chaturbate
+# Level2: stripchat
+# Level2: livejasmin
+# Level2: bongacams
+# Level2: camsoda
+# Level2: myfreecams
+# Level2: flirt4free
+# Level2: nhentai
+# Level2: hanime
+# Level2: hentaihaven
+# Level2: missav
+# Level2: javhd
+# Level2: javmost
+# Level2: javbus
+# Level2: vlxx
 
 # 03. Nội dung người lớn - từ khóa chung (Level 2)
 # Các dòng # Level2: được Server 567+ nhập vào Level 2, Server cũ bỏ qua.
