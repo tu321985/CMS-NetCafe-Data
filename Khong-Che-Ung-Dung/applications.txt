@@ -68,7 +68,19 @@ javmost
 javbus
 vlxx
 
-# 03. Phần mềm điều khiển từ xa
+# 03. Nội dung người lớn - từ khóa chung (Level 2)
+# Các dòng # Level2: được Server 567+ nhập vào Level 2, Server cũ bỏ qua.
+# Level2: sex
+# Level2: xxx
+# Level2: 18+
+# Level2: phim nguoi lon
+# Level2: phim người lớn
+# Level2: phim heo
+# Level2: chịch
+# Level2: địt nhau
+# Level2: dit nhau
+
+# 04. Phần mềm điều khiển từ xa
 AeroAdmin
 Ammyy Admin
 AnyDesk
@@ -82,7 +94,7 @@ UltraViewer
 UltraVNC
 Weezo first launch
 
-# 04. Phần mềm can thiệp, Kill ứng dụng
+# 05. Phần mềm can thiệp, Kill ứng dụng
 1PowerTool
 Disable Billing Client
 Kill Billing Client
@@ -99,7 +111,7 @@ Stop Billing Client
 System Informer
 Terminate Billing Client
 
-# 05. Can thiệp phần mềm tính tiền
+# 06. Can thiệp phần mềm tính tiền
 Billing Bypass
 Billing Time Hack
 CMS NetCafe Bypass
@@ -139,7 +151,7 @@ time csm
 Tăng giờ chơi
 Đóng băng giờ chơi
 
-# 06. Phần mềm Hack / Cheat game
+# 07. Phần mềm Hack / Cheat game
 Aimbot
 battleground hack
 Cheat Engine
@@ -161,7 +173,7 @@ pubg steam hack
 Valorant Cheat
 Wallhack
 
-# 07. Công cụ can thiệp kết nối mạng
+# 08. Công cụ can thiệp kết nối mạng
 B2 DoS
 DDoS
 ettercap
@@ -170,7 +182,7 @@ IP Attacher
 NetCut
 WinPcap
 
-# 08. Công cụ quản lý tiến trình, hệ thống
+# 09. Công cụ quản lý tiến trình, hệ thống
 AnVir Task Manager
 Daphne
 DTaskManager
@@ -182,5 +194,5 @@ Task Manager DeLuxe
 TaskExplorer
 Trình quản lý tác vụ
 
-# 09. Công cụ khác - kiểm tra trước khi bật
+# 10. Công cụ khác - kiểm tra trước khi bật
 EagleGet
