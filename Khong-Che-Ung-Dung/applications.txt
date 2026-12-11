@@ -3,7 +3,33 @@
 # Dòng tiêu đề nhóm dạng # 01. Mô tả; thứ tự nhóm theo vị trí trong file.
 # Mỗi dòng bên dưới là một từ khóa; không đổi nội dung từ khóa khi phân nhóm.
 
-# 01. Phần mềm điều khiển từ xa
+# 01. Website cờ bạc, cá cược
+166bet
+188BET
+bet365
+Bodog
+fly88
+
+fun88
+m88
+w88
+fb88
+12bet
+v9bet
+bong88
+agbong88
+viva88
+m8168live
+sbobet
+1xbet
+jun88
+789bet
+shbet
+hi88
+mu88
+tf88
+
+# 02. Phần mềm điều khiển từ xa
 AeroAdmin
 Ammyy Admin
 AnyDesk
@@ -17,7 +43,7 @@ UltraViewer
 UltraVNC
 Weezo first launch
 
-# 02. Phần mềm can thiệp, Kill ứng dụng
+# 03. Phần mềm can thiệp, Kill ứng dụng
 1PowerTool
 Disable Billing Client
 Kill Billing Client
@@ -34,7 +60,7 @@ Stop Billing Client
 System Informer
 Terminate Billing Client
 
-# 03. Can thiệp phần mềm tính tiền
+# 04. Can thiệp phần mềm tính tiền
 Billing Bypass
 Billing Time Hack
 CMS NetCafe Bypass
@@ -74,7 +100,7 @@ time csm
 Tăng giờ chơi
 Đóng băng giờ chơi
 
-# 04. Phần mềm Hack / Cheat game
+# 05. Phần mềm Hack / Cheat game
 Aimbot
 battleground hack
 Cheat Engine
@@ -96,31 +122,6 @@ pubg steam hack
 Valorant Cheat
 Wallhack
 
-# 05. Website cờ bạc, cá cược
-166bet
-188BET
-bet365
-Bodog
-fly88
-
-fun88
-m88
-w88
-fb88
-12bet
-v9bet
-bong88
-agbong88
-viva88
-m8168live
-sbobet
-1xbet
-jun88
-789bet
-shbet
-hi88
-mu88
-tf88
 # 06. Công cụ can thiệp kết nối mạng
 B2 DoS
 DDoS
