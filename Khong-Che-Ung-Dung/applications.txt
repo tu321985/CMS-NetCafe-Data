@@ -1,4 +1,4 @@
-# Danh sách tiêu đề ứng dụng cần quản lý - Level 1
+# Danh sách tiêu đề ứng dụng cần quản lý
 # Mặc định CHƯA CẤM; chủ quán kiểm tra trước khi bật.
 # Dòng tiêu đề nhóm dạng # 01. Mô tả; thứ tự nhóm theo vị trí trong file.
 # Mỗi dòng bên dưới là một từ khóa; không đổi nội dung từ khóa khi phân nhóm.
@@ -29,7 +29,7 @@ hi88
 mu88
 tf88
 
-# 02. Website nội dung người lớn (tên riêng - Level 2)
+# 02. Website Nội Dung Người Lớn
 # Level2: pornhub
 # Level2: xvideos
 # Level2: xnxx
@@ -68,8 +68,6 @@ tf88
 # Level2: javbus
 # Level2: vlxx
 
-# 03. Nội dung người lớn - từ khóa chung (Level 2)
-# Các dòng # Level2: được Server 567+ nhập vào Level 2, Server cũ bỏ qua.
 # Level2: sex
 # Level2: xxx
 # Level2: 18+
@@ -80,7 +78,7 @@ tf88
 # Level2: địt nhau
 # Level2: dit nhau
 
-# 04. Phần mềm điều khiển từ xa
+# 03. Phần mềm điều khiển từ xa
 AeroAdmin
 Ammyy Admin
 AnyDesk
@@ -94,7 +92,7 @@ UltraViewer
 UltraVNC
 Weezo first launch
 
-# 05. Phần mềm can thiệp, Kill ứng dụng
+# 04. Phần mềm can thiệp, Kill ứng dụng
 1PowerTool
 Disable Billing Client
 Kill Billing Client
@@ -111,7 +109,7 @@ Stop Billing Client
 System Informer
 Terminate Billing Client
 
-# 06. Can thiệp phần mềm tính tiền
+# 05. Can thiệp phần mềm tính tiền
 Billing Bypass
 Billing Time Hack
 CMS NetCafe Bypass
@@ -151,7 +149,7 @@ time csm
 Tăng giờ chơi
 Đóng băng giờ chơi
 
-# 07. Phần mềm Hack / Cheat game
+# 06. Phần mềm Hack / Cheat game
 Aimbot
 battleground hack
 Cheat Engine
@@ -173,7 +171,7 @@ pubg steam hack
 Valorant Cheat
 Wallhack
 
-# 08. Công cụ can thiệp kết nối mạng
+# 07. Công cụ can thiệp kết nối mạng
 B2 DoS
 DDoS
 ettercap
@@ -182,7 +180,7 @@ IP Attacher
 NetCut
 WinPcap
 
-# 09. Công cụ quản lý tiến trình, hệ thống
+# 08. Công cụ quản lý tiến trình, hệ thống
 AnVir Task Manager
 Daphne
 DTaskManager
@@ -194,5 +192,5 @@ Task Manager DeLuxe
 TaskExplorer
 Trình quản lý tác vụ
 
-# 10. Công cụ khác - kiểm tra trước khi bật
+# 09. Công cụ khác - kiểm tra trước khi bật
 EagleGet
