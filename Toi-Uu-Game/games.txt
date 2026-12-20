@@ -9,9 +9,9 @@ League of Legends.exe
 VALORANT-Win64-Shipping.exe
 # Game: VALORANT
 fifa4zf.exe
-# Game: FIFA Online 4 / FC Online
+# Game: FIFA Online 4
 fczf.exe
-# Game: FIFA Online 4 / FC Online
+# Game: FIFA Online 4
 TFTClient-Win64-Shipping.exe
 # Game: Đấu Trường Chân Lý (TFT)
 RobloxPlayerBeta.exe
